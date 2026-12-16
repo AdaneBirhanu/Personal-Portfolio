@@ -14,7 +14,7 @@ This is my personal portfolio website. It shows my skills and projects.
 ## How to Run
 
 Open `index.html` in your browser.
-or you can see it using this link https://spiffy-cocada-076438.netlify.app
+or you can see it using this link https://spiffy-cocada-076438.netlify.app](https://magical-sprite-3d29a5.netlify.app)
 
 ## Contact
 
