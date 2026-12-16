@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adane Birhanu` Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header class="navbar">
+        <a href="#home" class="logo">Adane Birhanu</a>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-right">
+            <button id="themeBtn" title="Change theme">🌙</button>
+            <button id="menuBtn" title="Menu">☰</button>
+        </div>
+    </header>
+
+
+    <section id="home" class="hero">
+        <p class="hello">Hello, I'm</p>
+        <h1>Adane Birhanu</h1>
+        <h2>Software Engineering Student</h2>
+        <p class="hero-text">
+            I'm a third-year student at Bahir Dar University. I like building
+            things for the web and I'm learning something new every week.
+        </p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">See my work</a>
+            <a href="#contact" class="btn btn-outline">Contact me</a>
+        </div>
+    </section>
+
+
+    <section id="about" class="section">
+        <h2 class="section-title">About me</h2>
+        <div class="about-box">
+            <p>
+                I study Software Engineering at Bahir Dar University, Ethiopia.
+                I enjoy solving problems with code and I'm currently focusing on
+                web development (HTML, CSS and JavaScript).
+            </p>
+            <p>
+                Outside class I practice Git, work on small projects and try to
+                get better every day.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="skills" class="section alt">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Git &amp; GitHub</span>
+            <span>Java</span>
+            <span>C++</span>
+        </div>
+    </section>
+
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Weather App</h3>
+                <p>Search any city and see the current temperature, conditions and wind using a live weather API.</p>
+                <p class="tech">HTML · CSS · JavaScript · Open-Meteo API</p>
+                <div class="card-links">
+                    <a href="https://statuesque-zabaione-c07cfd.netlify.app" target="_blank" class="card-link">Live demo
+                        →</a>
+                    <a href="https://github.com/AdaneBirhanu/weather-app" target="_blank" class="card-link">GitHub
+                        code
+                        →</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Passenger Counter</h3>
+                <p>My first JavaScript project. Count people entering a station, save each count, and reset when needed.
+                </p>
+                <p class="tech">HTML · CSS · JavaScript</p>
+                <div class="card-links">
+                    <a href="https://beamish-snickerdoodle-d07c9e.netlify.app/" target="_blank" class="card-link">Live
+                        demo →</a>
+                    <a href="https://github.com/AdaneBirhanu/Passenger-Counter-App-" target="_blank"
+                        class="card-link">GitHub
+                        code →</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Rock Paper Scissors</h3>
+                <p>Play against the computer. Pick rock, paper or scissors, see who wins each round, and keep track of
+                    the score.</p>
+                <p class="tech">HTML · CSS · JavaScript</p>
+                <div class="card-links">
+                    <a href="https://candid-kulfi-43016c.netlify.app" target="_blank" class="card-link">Live demo →</a>
+                    <a href="https://github.com/AdaneBirhanu/Rock-paper-scissors-Game" target="_blank"
+                        class="card-link">GitHub code →</a>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+
+    <section id="contact" class="section alt">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-text">Want to work together or just say hi? Send me a message.</p>
+
+        <form id="contactForm" class="form">
+            <input type="text" id="name" placeholder="Your name" required>
+            <input type="email" id="email" placeholder="Your email" required>
+            <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+            <button type="submit" class="btn">Send</button>
+        </form>
+
+        <div class="socials">
+            <a href="https://github.com/AdaneBirhanu" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+            <a href="adanebirhanu19@gmail.com">Email</a>
+            <a href="https://t.me/Just20202020" target="_blank">Telegram</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Adane Birahnu. Bahir Dar, Ethiopia.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
