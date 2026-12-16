@@ -1,4 +1,4 @@
-/* ---------- basic setup ---------- */
+
 :root {
     --bg: #ffffff;
     --bg-alt: #f3f5f9;
@@ -9,7 +9,6 @@
     --border: #e2e5ec;
 }
 
-/* dark theme colors, JS adds this class to body */
 body.dark {
     --bg: #12141a;
     --bg-alt: #1a1d26;
@@ -46,7 +45,7 @@ ul {
     list-style: none;
 }
 
-/* ---------- navbar ---------- */
+
 .navbar {
     position: fixed;
     top: 0;
@@ -96,7 +95,7 @@ ul {
 }
 
 
-/* ---------- hero ---------- */
+
 .hero {
     min-height: 100vh;
     display: flex;
@@ -178,7 +177,7 @@ ul {
     margin-top: 8px;
 }
 
-/* about */
+
 .about-box {
     max-width: 700px;
 }
@@ -187,7 +186,7 @@ ul {
     margin-bottom: 15px;
 }
 
-/* skills */
+
 .skills {
     display: flex;
     flex-wrap: wrap;
@@ -206,7 +205,7 @@ ul {
     color: var(--main);
 }
 
-/* projects */
+
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -243,7 +242,7 @@ ul {
     font-weight: 600;
 }
 
-/* contact */
+
 .contact-text {
     margin-bottom: 20px;
 }
@@ -291,7 +290,7 @@ ul {
     text-decoration: underline;
 }
 
-/* footer */
+
 footer {
     text-align: center;
     padding: 20px;
@@ -299,8 +298,7 @@ footer {
     border-top: 1px solid var(--border);
 }
 
-/* ---------- phone / small screens ---------- */
-/* ---------- phone / small screens ---------- */
+
 @media (max-width: 700px) {
 
     .navbar {
