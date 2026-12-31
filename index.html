@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adane Birhanu` Portfolio</title>
+    <meta name="description" content="Portfolio of Adane Birhanu, a Software Engineering student at Bahir Dar University.">
+    <title>Adane Birhanu | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,7 +14,7 @@
 
     <header class="navbar">
         <a href="#home" class="logo">Adane Birhanu</a>
-        <nav>
+        <nav aria-label="Main navigation">
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -22,15 +23,15 @@
             </ul>
         </nav>
         <div class="nav-right">
-            <button id="themeBtn" title="Change theme">🌙</button>
-            <button id="menuBtn" title="Menu">☰</button>
+            <button id="themeBtn" type="button" title="Change theme" aria-label="Switch to dark theme">🌙</button>
+            <button id="menuBtn" type="button" title="Menu" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">☰</button>
         </div>
     </header>
 
 
     <section id="home" class="hero">
 
-    
+
         <div class="hero-content">
             <p class="hello">Hello, I'm</p>
 
@@ -50,9 +51,9 @@
             </div>
         </div>
 
-        
+
         <div class="hero-image">
-            <img src="profile.png" alt="Adane Birhanu">
+            <img src="profile.png" alt="Adane Birhanu" width="380" height="430" fetchpriority="high">
         </div>
 
     </section>
@@ -76,13 +77,83 @@
 
     <section id="skills" class="section alt">
         <h2 class="section-title">Skills</h2>
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Git &amp; GitHub</span>
-            <span>Java</span>
-            <span>C++</span>
+
+        <div class="skill-groups">
+            <div class="skill-group">
+                <h3 class="skill-group-title">Frontend Development</h3>
+                <div class="skill-cards">
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <img src="assets/icons/html5.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+                        </div>
+                        <div>
+                            <h4>HTML</h4>
+                            <p>Building well-structured, semantic web pages.</p>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <img src="assets/icons/css3.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+                        </div>
+                        <div>
+                            <h4>CSS</h4>
+                            <p>Styling responsive layouts with modern CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <img src="assets/icons/javascript.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+                        </div>
+                        <div>
+                            <h4>JavaScript</h4>
+                            <p>Adding interactivity and dynamic behaviour to web pages.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3 class="skill-group-title">Programming Languages</h3>
+                <div class="skill-cards">
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <img src="assets/icons/java.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+                        </div>
+                        <div>
+                            <h4>Java</h4>
+                            <p>Object-oriented programming for coursework and problem solving.</p>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">
+                            <img src="assets/icons/cplusplus.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+                        </div>
+                        <div>
+                            <h4>C++</h4>
+                            <p>Programming fundamentals and algorithmic problem solving.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3 class="skill-group-title">Development Tools</h3>
+                <div class="skill-cards">
+                    <article class="skill-card">
+                        <div class="skill-icon skill-icon-pair">
+                            <img src="assets/icons/git.svg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                            <img class="icon-github" src="assets/icons/github.svg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                        </div>
+                        <div>
+                            <h4>Git &amp; GitHub</h4>
+                            <p>Tracking changes and sharing code with version control.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -91,47 +162,63 @@
         <h2 class="section-title">Projects</h2>
         <div class="cards">
 
-            <div class="card">
-                <h3>Weather App</h3>
-                <p>Search any city and see the current temperature, conditions and wind using a live weather API.</p>
-                <p class="tech">HTML · CSS · JavaScript · Open-Meteo API</p>
-                <div class="card-links">
-                    <a href="https://statuesque-zabaione-c07cfd.netlify.app" target="_blank" class="card-link">Live demo
-                        →</a>
-                    <a href="https://github.com/AdaneBirhanu/weather-app" target="_blank" class="card-link">GitHub
-                        code
-                        →</a>
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="assets/projects/weather-app.jpg" alt="Weather App screen with a search field for a city" width="800" height="500" loading="lazy" decoding="async">
                 </div>
-            </div>
-            <div class="card">
-                <h3>Passenger Counter</h3>
-                <p>My first JavaScript project. Count people entering a station, save each count, and reset when needed.
-                </p>
-                <p class="tech">HTML · CSS · JavaScript</p>
-                <div class="card-links">
-                    <a href="https://beamish-snickerdoodle-d07c9e.netlify.app/" target="_blank" class="card-link">Live
-                        demo →</a>
-                    <a href="https://github.com/AdaneBirhanu/Passenger-Counter-App-" target="_blank"
-                        class="card-link">GitHub
-                        code →</a>
+                <div class="project-content">
+                    <h3>Weather App</h3>
+                    <p>Search any city and see the current temperature, conditions and wind using a live weather API.</p>
+                    <div class="tech-badges" aria-label="Technologies used">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Open-Meteo API</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/AdaneBirhanu/weather-app" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub Code</a>
+                        <a href="https://statuesque-zabaione-c07cfd.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-small">Live Demo <span aria-hidden="true">→</span></a>
+                    </div>
                 </div>
-            </div>
-            <div class="card">
-                <h3>Rock Paper Scissors</h3>
-                <p>Play against the computer. Pick rock, paper or scissors, see who wins each round, and keep track of
-                    the score.</p>
-                <p class="tech">HTML · CSS · JavaScript</p>
-                <div class="card-links">
-                    <a href="https://candid-kulfi-43016c.netlify.app" target="_blank" class="card-link">Live demo →</a>
-                    <a href="https://github.com/AdaneBirhanu/Rock-paper-scissors-Game" target="_blank"
-                        class="card-link">GitHub code →</a>
+            </article>
+
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="assets/projects/passenger-counter.jpg" alt="Passenger Counter app with a counter, buttons and a train background" width="800" height="500" loading="lazy" decoding="async">
                 </div>
-            </div>
-        </div>
+                <div class="project-content">
+                    <h3>Passenger Counter</h3>
+                    <p>My first JavaScript project. Count people entering a station, save each count, and reset when needed.</p>
+                    <div class="tech-badges" aria-label="Technologies used">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/AdaneBirhanu/Passenger-Counter-App-" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub Code</a>
+                        <a href="https://beamish-snickerdoodle-d07c9e.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-small">Live Demo <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </article>
 
-
-
-
+            <article class="card project-card">
+                <div class="project-media">
+                    <img src="assets/projects/rock-paper-scissors.jpg" alt="Rock Paper Scissors game with hand choices, score and control buttons" width="800" height="500" loading="lazy" decoding="async">
+                </div>
+                <div class="project-content">
+                    <h3>Rock Paper Scissors</h3>
+                    <p>Play against the computer. Pick rock, paper or scissors, see who wins each round, and keep track of the score.</p>
+                    <div class="tech-badges" aria-label="Technologies used">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/AdaneBirhanu/Rock-paper-scissors-Game" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">GitHub Code</a>
+                        <a href="https://candid-kulfi-43016c.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-small">Live Demo <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </article>
         </div>
     </section>
 
@@ -140,26 +227,42 @@
         <h2 class="section-title">Contact</h2>
         <p class="contact-text">Want to work together or just say hi? Send me a message.</p>
 
-        <form id="contactForm" class="form">
-            <input type="text" id="name" placeholder="Your name" required>
-            <input type="email" id="email" placeholder="Your email" required>
-            <textarea id="message" rows="5" placeholder="Your message" required></textarea>
-            <button type="submit" class="btn">Send</button>
+        <form id="contactForm" class="form" action="backend/contact.php" method="post">
+            <input type="hidden" name="csrf_token" id="csrfToken" value="">
+            <input type="hidden" name="form_started_at" id="formStartedAt" value="">
+
+            <div class="hp-field" aria-hidden="true">
+                <label for="website">Leave this field empty</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <label for="name" class="sr-only">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" minlength="2" maxlength="100" autocomplete="name" required>
+
+            <label for="email" class="sr-only">Your email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" maxlength="254" autocomplete="email" inputmode="email" required>
+
+            <label for="message" class="sr-only">Your message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message" minlength="10" maxlength="5000" required></textarea>
+
+            <button type="submit" class="btn" id="submitBtn">Send</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite" tabindex="-1"></p>
         </form>
 
         <div class="socials">
-            <a href="https://github.com/AdaneBirhanu" target="_blank">GitHub</a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
-            <a href="adanebirhanu19@gmail.com">Email</a>
-            <a href="https://t.me/Just20202020" target="_blank">Telegram</a>
+            <a href="https://github.com/AdaneBirhanu" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:adanebirhanu19@gmail.com">Email</a>
+            <a href="https://t.me/Just20202020" target="_blank" rel="noopener noreferrer">Telegram</a>
         </div>
     </section>
 
     <footer>
-        <p>© <span id="year"></span> Adane Birahnu. Bahir Dar, Ethiopia.</p>
+        <p>© <span id="year"></span> Adane Birhanu. Bahir Dar, Ethiopia.</p>
     </footer>
 
     <script src="script.js"></script>
+    <script src="contact.js"></script>
 </body>
 
 </html>
