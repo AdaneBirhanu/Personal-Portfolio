@@ -29,7 +29,7 @@ The form is in `index.html`; its behaviour is in `contact.js`; its server endpoi
 4. Server-side checks in `backend/contact.php`:
    - **Method:** only `POST` is accepted (other methods return `405`).
    - **CSRF:** the token from the `X-CSRF-Token` header or `csrf_token` field must match the session token (constant-time comparison). Failure returns `419`.
-   - **Honeypot:** the hidden `website` field must be empty; a filled field returns `422`.
+   - **Honeypot:** the hidden `subject` field must be empty; a filled field returns `422`.
    - **Timing trap:** `form_started_at` must be an integer timestamp and the elapsed time must be between 2 seconds and 24 hours; otherwise a `422` response with code `expired_form` is returned and the client requests a fresh token.
    - **Validation:**
      - Name: 2–100 characters, letters (Unicode), spaces, apostrophes, periods and hyphens only.

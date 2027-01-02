@@ -29,7 +29,8 @@ try {
     }
 
     // Honeypot: real visitors never see or fill this field.
-    $honeypot = $_POST['website'] ?? '';
+    // The field is named "subject" rather than "website" to avoid browser autofill false positives.
+    $honeypot = $_POST['subject'] ?? '';
     if (!is_string($honeypot) || trim($honeypot) !== '') {
         json_response([
             'success' => false,
