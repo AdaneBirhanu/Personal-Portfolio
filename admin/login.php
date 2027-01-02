@@ -45,7 +45,12 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
                 $errors[] = 'Too many failed attempts. Please try again later.';
             } else {
                 $admin = admin_find_by_username($username);
-                $isValid = $admin !== false && password_verify($password, (string) $admin['password_hash']);
+                // Verify against a throwaway hash when the username does not exist
+                // so unknown and known usernames take comparable time to reject.
+                $dummyHash = '$2y$12$g/II1RB4Z7/M.oFZeiUr4eLHwaY6i30jF9GafiD3xlvEtw0wNbDgq';
+                $hashToCheck = $admin !== false ? (string) $admin['password_hash'] : $dummyHash;
+                $passwordMatches = password_verify($password, $hashToCheck);
+                $isValid = $admin !== false && $passwordMatches;
 
                 if ($isValid) {
                     if (password_needs_rehash((string) $admin['password_hash'], PASSWORD_DEFAULT)) {

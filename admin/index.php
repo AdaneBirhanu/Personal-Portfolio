@@ -146,9 +146,7 @@ $adminName = (string) ($_SESSION['admin_username'] ?? 'Admin');
                 <h2><?= $q !== '' ? 'No matching messages' : 'No messages yet' ?></h2>
                 <p><?= $q !== '' ? 'Try searching for a different name or email address.' : 'When a visitor sends the contact form, their message will appear here.' ?></p>
                 <?php if ($q !== ''): ?>
-                    <div style="margin-top: 18px;">
-                        <a class="btn btn-light" href="index.php">View all messages</a>
-                    </div>
+                    <a class="btn btn-light empty-state-action" href="index.php">View all messages</a>
                 <?php endif; ?>
             </section>
         <?php else: ?>

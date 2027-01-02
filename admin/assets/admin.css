@@ -459,6 +459,10 @@ input:focus-visible {
     color: var(--muted);
 }
 
+.empty-state-action {
+    margin-top: 18px;
+}
+
 .pagination {
     display: flex;
     align-items: center;
